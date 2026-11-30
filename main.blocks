@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="5wN|PxPIB!]SEXa{t,#6">mySprite</variable><variable id="}$Tz,#e%JUrGCsq=w8f0">mySprite2</variable><variable type="KIND_SpriteKind" id=")@#tgUzI^6D+s4b=iV0h">Player</variable><variable type="KIND_SpriteKind" id="hF9XB0K%WQ^g@8ktQ.P-">Projectile</variable><variable type="KIND_SpriteKind" id="j4:W6V1wE$5uUe*fRKw0">Food</variable><variable type="KIND_SpriteKind" id="Rcj-Z^t{@M{Ld:^xjBi?">Enemy</variable></variables><block type="gameupdate" id="rhgki;9M%LQ@}DzXVx#3" x="8" y="-239"><statement name="HANDLER"><block type="variables_set" id="[:.vB.0C,je@Z@,SO@5f"><field name="VAR" id="}$Tz,#e%JUrGCsq=w8f0">mySprite2</field><value name="VALUE"><shadow type="math_number" id="k!6pMo$gI5c-4TGIA-k!"><field name="NUM">0</field></shadow><block type="spritescreate" id="r_0FC9pJbUSvIm@OW!M#"><value name="img"><shadow type="screen_image_picker" id="_6U^)Q#tqUKutDC}h8xY"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="i-hmi9^QwuA?/,g{S1E$"><field name="MEMBER">Player</field></shadow></value></block></value></block></statement></block><block type="variables_set" id="5W-+[X(JWL=Nj/BITW+*" disabled-reasons="pxt_automatic_disabled" x="0" y="0"><field name="VAR" id="5wN|PxPIB!]SEXa{t,#6">mySprite</field><value name="VALUE"><shadow type="math_number" id="kliYGn@c*p5oA:;.X[q%"><field name="NUM">0</field></shadow><block type="rcRender_getRenderSpriteVariable" id="y[MR^~VMnSqM@V=LHQ3r" disabled-reasons="pxt_automatic_disabled"></block></value><next><block type="rcRender_toggleViewMode" id="dKbdIorcL@_4QhVKXaWU" disabled-reasons="pxt_automatic_disabled"></block></next></block><block type="pxt-on-start" id="fsK@GU}O9oc0|CBzx,3+" x="403" y="-13"><statement name="HANDLER"><block type="set_current_tilemap" id="kAs4)Y@;}j3Z`PWoDqjE"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="a(jwffOy!@aK[DP*DJ+T"><field name="tilemap">tilemap`level2`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level2"}}</data></shadow></value></block></statement></block></xml>
