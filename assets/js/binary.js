@@ -1,4 +1,4 @@
-// meta={"simUrl":"https://trg-arcade.userpxt.io/v4.1.32/---simulator","cdnUrl":"https://cdn.makecode.com","version":"0.0.1","target":"arcade","targetVersion":"4.1.32","repo":"isaiah1217/raycast-horror"}
+// meta={"simUrl":"https://trg-arcade.userpxt.io/v4.1.32/---simulator","cdnUrl":"https://cdn.makecode.com","version":"0.0.2","target":"arcade","targetVersion":"4.1.32","repo":"isaiah1217/raycast-horror"}
 // total=2023963 new=3.44% cached=68.86% other=27.69%
 (function (ectx) {
 'use strict';
@@ -636,7 +636,7 @@ const pxsim_pxtrt = pxsim.pxtrt;
 const pxsim_numops = pxsim.numops;
 
 
-function _main___P22492(s) {
+function _main___P22602(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -1467,13 +1467,13 @@ switch (step) {
     return leave(s, r0)
   default: oops()
 } } }
-_main___P22492.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"main.ts","functionName":"<main>","argumentNames":[]}
-_main___P22492.continuations = [  ]
+_main___P22602.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"main.ts","functionName":"<main>","argumentNames":[]}
+_main___P22602.continuations = [  ]
 
-function _main___P22492_mk(s) {
+function _main___P22602_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: _main___P22492, depth: s.depth + 1,
+        parent: s, fn: _main___P22602, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
   tmp_1: undefined,
@@ -52748,5 +52748,5 @@ const sprites_StaticObstacle__C2548_VT = mkVTable({
 
 const breakpoints = setupDebugger(1, ["transparency16___4996","mySprite2___4994"])
 
-return _main___P22492
+return _main___P22602
 })
