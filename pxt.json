@@ -7,7 +7,9 @@
         "animation": "*",
         "controller": "*",
         "pxt-raycasting": "github:aqeeaqee/pxt-raycasting#v0.3.18",
-        "color-coded-tilemap": "*"
+        "color-coded-tilemap": "*",
+        "Timers": "github:microsoft/arcade-timers#v1.1.0",
+        "multiplayer": "*"
     },
     "files": [
         "main.blocks",
