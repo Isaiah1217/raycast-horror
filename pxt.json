@@ -9,7 +9,10 @@
         "pxt-raycasting": "github:aqeeaqee/pxt-raycasting#v0.3.18",
         "color-coded-tilemap": "*",
         "Timers": "github:microsoft/arcade-timers#v1.1.0",
-        "multiplayer": "*"
+        "multiplayer": "*",
+        "arcade-sprite-util": "github:jwunderl/arcade-sprite-util#v0.6.0",
+        "arcade-piano-roll": "github:microsoft/arcade-piano-roll#v0.0.1",
+        "arcade-character-animations": "github:microsoft/arcade-character-animations#v0.1.0"
     },
     "files": [
         "main.blocks",
